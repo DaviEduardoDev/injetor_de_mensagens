@@ -37,6 +37,22 @@ Para que a funcionalidade de "Esqueceu a senha?" funcione corretamente e evite e
 
 Este arquivo contém o passo a passo para hospedar o `reset_password.html` e configurar o painel do Supabase.
 
+## 🏗️ Como Construir (Build)
+
+Este projeto funciona tanto para **Chrome/Edge** quanto para **Firefox**, mas cada um exige um arquivo `manifest.json` levemente diferente.
+
+Para facilitar, use o script de build incluído:
+
+1.  Abra o terminal na pasta do projeto.
+2.  Execute:
+    ```bash
+    ./build.sh
+    ```
+3.  O script criará uma pasta `dist/` com:
+    *   `dist/injetor-chrome.zip`: Versão pronta para Chrome Web Store.
+    *   `dist/injetor-firefox.zip`: Versão pronta para Firefox Add-ons.
+    *   Pastas descompactadas `dist/chrome` e `dist/firefox` para carregar em modo desenvolvedor.
+
 ## 📂 Estrutura do Projeto
 
 *   `manifest.json`: Configuração principal da extensão.
