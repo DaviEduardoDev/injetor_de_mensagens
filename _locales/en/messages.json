@@ -1,0 +1,17 @@
+{
+    "extName": {
+        "message": "Message Injector"
+    },
+    "extDesc": {
+        "message": "A notepad extension with Supabase auth and copy/paste automation."
+    },
+    "contextMenuRoot": {
+        "message": "Message Injector"
+    },
+    "noNotes": {
+        "message": "No notes available"
+    },
+    "untitledNote": {
+        "message": "Untitled Note"
+    }
+}

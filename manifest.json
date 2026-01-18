@@ -1,0 +1,48 @@
+{
+   "action": {
+      "default_icon": "app-icon128.png",
+      "default_popup": "index.html"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [
+      {
+         "all_frames": true,
+         "js": [
+            "content.js"
+         ],
+         "match_about_blank": true,
+         "matches": [
+            "\u003Call_urls>"
+         ]
+      }
+   ],
+   "default_locale": "pt_BR",
+   "description": "__MSG_extDesc__",
+   "icons": {
+      "128": "app-icon128.png",
+      "16": "app-icon16.png",
+      "48": "app-icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqQX+ajHsADrkVNbgEZMkdVweAubT7Cy21mToCG/s8ZHFO9lFgF5B/n/MnyCHvgJJIfDEhNc4AHihTFssIFxu9lu8k6FIXeZdD4rAjzXVJu9PepqCM2pxl0gbseQPtDI4n8r2xz3icsffU8MDHOxMRaeUgSs4B8dLQbxpWT1sJdjaH5je6CMj3UGEhGqfSvyOadXNkP1kCtEnof6iIdadn/cKc+cxwM7D39vHomWFz2+H3I1rWPqPIb9if0uXd4mnRPVD/wdXS8254IKatw1pnuCYDhG33XASBXmtmchS3qzMsk+gjR6HO7dzqOsPLsCSoFyu/wGZ/Gz43AZ4Pxc22wIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extName__",
+   "commands": {
+      "open-search": {
+         "suggested_key": {
+            "default": "Ctrl+Shift+U",
+            "mac": "Command+Shift+U"
+         },
+         "description": "Open Quick Search"
+      }
+   },
+   "permissions": [
+      "activeTab",
+      "storage",
+      "scripting",
+      "contextMenus"
+   ],
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "2.0.0"
+}

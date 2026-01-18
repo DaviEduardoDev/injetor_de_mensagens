@@ -1,0 +1,17 @@
+{
+    "extName": {
+        "message": "Injetor de Mensagens"
+    },
+    "extDesc": {
+        "message": "Uma extensão de bloco de notas com autenticação Supabase e automação de copiar/colar."
+    },
+    "contextMenuRoot": {
+        "message": "Injetor de Mensagens"
+    },
+    "noNotes": {
+        "message": "Nenhuma nota disponível"
+    },
+    "untitledNote": {
+        "message": "Nota sem título"
+    }
+}
